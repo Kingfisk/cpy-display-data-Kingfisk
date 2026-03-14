@@ -1,0 +1,5 @@
+Adafruit CircuitPython 10.1.3 on 2026-02-20; Adafruit PyPortal Titano with samd51j20
+Board ID:pyportal_titano
+UID:0B60EA933353385320202035314311FF
+boot.py output:
+BOOT: Internal cache mode (rw filesystem).
